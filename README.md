@@ -138,13 +138,13 @@ wrangler.jsonc          Cloudflare Workers 静态资源（nieniele）
 
 | | 小满 · 数字华容道 | 捏捏乐（本项目） |
 | --- | --- | --- |
-| 目录 | `~/Desktop/GitHub项目-华容道` | `~/Desktop/GitHub项目-捏捏乐` |
+| 目录 | `~/Desktop/项目/源码项目/xiaoman-slide` | `~/Desktop/项目/源码项目/nieniele` |
 | GitHub | [xudongdedong1988/xiaoman-slide](https://github.com/xudongdedong1988/xiaoman-slide) · public · **正常运营**（可提 Issue / PR） | [xudongdedong1988/nieniele](https://github.com/xudongdedong1988/nieniele) · public · 正常运营 |
 | 线上 | [xiaoman-slide.xudongdedong.workers.dev](https://xiaoman-slide.xudongdedong.workers.dev) | [nieniele.xudongdedong.workers.dev](https://nieniele.xudongdedong.workers.dev) |
 | 本地存储键 | `xiaoman-slide.v1` | `nieniele.profile.v1` |
-| 历史归档快照 | `~/Desktop/GitHub项目-归档/`（v1.0.0 源码快照 + zip + 校验清单） | — |
+| 历史归档快照 | `~/Desktop/项目/归档/游戏项目/`（v1.0.0 源码快照 + zip + 校验清单） | — |
 
-两个项目都是公开的：**公开可读、公开可玩、也可以公开提 Issue / PR；所有权仍在项目所有者账号下。** 旧项目已按所有者要求解除只读归档、恢复正常运营；本地目录已更名为 `~/Desktop/GitHub项目-华容道`（原仓库、原远端、原提交历史与 `v1.0.0` 标签都没有变，线上站照常可玩）。`~/Desktop/GitHub项目-归档/` 里的只是 v1.0.0 历史快照，不再代表旧仓库的当前运营状态。
+两个项目都是公开的：**公开可读、公开可玩、也可以公开提 Issue / PR；所有权仍在项目所有者账号下。** 旧项目已按所有者要求解除只读归档、恢复正常运营；本地目录为 `~/Desktop/项目/源码项目/xiaoman-slide`（原仓库、原远端、原提交历史与 `v1.0.0` 标签都没有变，线上站照常可玩）。`~/Desktop/项目/归档/游戏项目/` 里的只是 v1.0.0 历史快照，不再代表旧仓库的当前运营状态。
 
 ## 开源许可
 

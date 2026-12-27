@@ -4,7 +4,7 @@
 
 ## 交付文件
 
-只写 `/Users/xudongchen/Desktop/GitHub项目-捏捏乐/src/crispy.js`（临时预览可放 `/tmp`），不改其他项目文件，不安装依赖，不调用 GitHub / Cloudflare。
+只写 `/Users/xudongchen/Desktop/项目/源码项目/nieniele/src/crispy.js`（临时预览可放 `/tmp`），不改其他项目文件，不安装依赖，不调用 GitHub / Cloudflare。
 
 浏览器与 Node 都可直接 `import`，不能有 DOM 依赖或副作用：
 

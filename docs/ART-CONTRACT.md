@@ -4,7 +4,7 @@
 
 ## 你要交付的文件
 
-只写 `/Users/xudongchen/Desktop/GitHub项目-捏捏乐/src/squishies.js`（可用 `/tmp` 做预览，不要改其他项目文件）。
+只写 `/Users/xudongchen/Desktop/项目/源码项目/nieniele/src/squishies.js`（可用 `/tmp` 做预览，不要改其他项目文件）。
 它是浏览器 ES module，也被 Node 测试直接 import，不能访问 DOM、不能有副作用。
 
 ```js

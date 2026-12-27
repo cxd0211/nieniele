@@ -1,8 +1,10 @@
 # 捏捏乐 · 软乎乎解压屋｜交付记录
 
-记录日期：2026-12-17（v1.0 首发记录）｜ 2026-12-17 补记 v1.1「脆皮捏捏」　｜　项目目录：`/Users/xudongchen/Desktop/GitHub项目-捏捏乐`
+记录日期：2026-12-17（v1.0 首发记录）｜ 2026-12-17 补记 v1.1「脆皮捏捏」　｜　项目目录：`/Users/xudongchen/Desktop/项目/源码项目/nieniele`
 
 > **阅读顺序：** 第 0–5 节是 **v1.0** 的完整交付历史，原样保留；第 6–11 节是 **v1.1**（双模式 + 第六只角色「糖壳桃桃」）的交付记录与证据。
+>
+> **目录变更（2026-12-27）：** 桌面项目已统一整理到 `~/Desktop/项目/`：本仓库现位于 `/Users/xudongchen/Desktop/项目/源码项目/nieniele`，华容道仓库位于 `~/Desktop/项目/源码项目/xiaoman-slide`，v1.0.0 历史快照位于 `~/Desktop/项目/归档/游戏项目/`。正文各交付日期段落里的 `~/Desktop/GitHub项目*` 是当时的位置，作为历史记录保留；需要执行的路径已改为当前位置。
 
 ## 一句话状态
 
@@ -261,7 +263,7 @@ v1.1 的截图：`desktop-crispy-home` / `crack1` / `crack3` / `broken` / `core`
 ## 12. v1.1 复现步骤
 
 ```sh
-cd /Users/xudongchen/Desktop/GitHub项目-捏捏乐
+cd /Users/xudongchen/Desktop/项目/源码项目/nieniele
 npm test                 # 47 个单元测试（TAP）
 npm run check            # 静态检查
 npm run build            # 先构建（构建里有 dist 模块完整性断言）
