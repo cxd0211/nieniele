@@ -8,7 +8,7 @@
 
 ## 一句话状态
 
-- **v1.0 已完成并公开。** 在线玩：[https://nieniele.xudongdedong.workers.dev/](https://nieniele.xudongdedong.workers.dev/)；源码：[https://github.com/xudongdedong1988/nieniele](https://github.com/xudongdedong1988/nieniele)。上一个项目「小满 · 数字华容道」原样保留并已归档，新旧两个项目各自有独立目录、Git 仓库、线上地址与本地存储键，彼此不混用。
+- **v1.0 已完成并公开。** 在线玩：[https://nieniele.xudongdedong.workers.dev/](https://nieniele.xudongdedong.workers.dev/)；源码：[https://github.com/cxd0211/nieniele](https://github.com/cxd0211/nieniele)。上一个项目「小满 · 数字华容道」原样保留并已归档，新旧两个项目各自有独立目录、Git 仓库、线上地址与本地存储键，彼此不混用。
 - **v1.1「脆皮捏捏」已实现、已提交、已部署上线。** 两种模式（捏捏乐 / 脆皮捏捏）、第六只角色「糖壳桃桃」、独立的今日脆响统计、旧存档自动兼容；线上已是 v1.1，14 个线上文件与本地 `dist` 逐字节一致，匿名访客可切到脆皮模式敲碎一只并在刷新后保留。
 
 ---
@@ -22,13 +22,13 @@
 1. **旧项目原位保留**：`/Users/xudongchen/Desktop/GitHub项目` 没有移动、改名、覆盖或提交任何文件；`main` 与 `origin/main` 仍是 `5f9c6bd`，线上站继续使用原地址。
 - **旧项目真正归档**：
    - 本地归档目录 `/Users/xudongchen/Desktop/GitHub项目-归档/`：`小满-数字华容道_v1.0.0/` 可浏览源码快照（45 个文件）、同内容 zip（4,583,819 字节，SHA-256 `e57c0bdc…1a5934`）、`README.md`（含归档 commit `5f9c6bd` 与 tag `v1.0.0 → 213857e` 的关系说明）、`SHA256SUMS.txt`（47 项全部通过）。
-   - GitHub 仓库 `xudongdedong1988/xiaoman-slide` 已设为 **Archived（只读）**；发布页 <https://github.com/xudongdedong1988/xiaoman-slide/releases/tag/v1.0.0> 对应真正的 v1.0.0 提交 `213857e`，标签未移动。归档后再次访问旧线上站仍为 HTTP 200、10,147 字节，首页 SHA-256 `1416e3f0…147d6074`，与归档快照的 `dist/index.html` 一致。
+   - GitHub 仓库 `cxd0211/xiaoman-slide` 已设为 **Archived（只读）**；发布页 <https://github.com/cxd0211/xiaoman-slide/releases/tag/v1.0.0> 对应真正的 v1.0.0 提交 `213857e`，标签未移动。归档后再次访问旧线上站仍为 HTTP 200、10,147 字节，首页 SHA-256 `1416e3f0…147d6074`，与归档快照的 `dist/index.html` 一致。
 - **新项目另起炉灶**：新建独立目录 `/Users/xudongchen/Desktop/GitHub项目-捏捏乐`、独立 `git init` 仓库、独立 GitHub 仓库 `nieniele`、独立 Worker `nieniele`、独立存储键 `nieniele.profile.v1`。没有复制任何华容道代码或文件。
 
 | | 小满 · 数字华容道（旧） | 捏捏乐（新） |
 | --- | --- | --- |
 | 目录 | `~/Desktop/GitHub项目`（原位保留） | `~/Desktop/GitHub项目-捏捏乐` |
-| GitHub | `xudongdedong1988/xiaoman-slide`（Archived 只读） | `xudongdedong1988/nieniele`（public） |
+| GitHub | `cxd0211/xiaoman-slide`（Archived 只读） | `cxd0211/nieniele`（public） |
 | 线上 | https://xiaoman-slide.xudongdedong.workers.dev | https://nieniele.xudongdedong.workers.dev |
 | localStorage | `xiaoman-slide.v1` | `nieniele.profile.v1` |
 | 本地归档 | `~/Desktop/GitHub项目-归档/` | 无需（本仓库自身即交付） |
@@ -115,10 +115,10 @@
 
 ## 4. 公开发布记录
 
-- **新仓库（public）**：<https://github.com/xudongdedong1988/nieniele>（独立 `git init`；`main` 已推；homepage、description、topics `h5 / squishy / stress-relief / vanilla-js` 已设置；发布页 <https://github.com/xudongdedong1988/nieniele/releases/tag/v1.0.0>）。
+- **新仓库（public）**：<https://github.com/cxd0211/nieniele>（独立 `git init`；`main` 已推；homepage、description、topics `h5 / squishy / stress-relief / vanilla-js` 已设置；发布页 <https://github.com/cxd0211/nieniele/releases/tag/v1.0.0>）。
 - **线上**：<https://nieniele.xudongdedong.workers.dev/>，Cloudflare Workers 静态资源，Worker 名 `nieniele`，无后端；部署版本 ID `b7a23bfa-061e-4c70-b29b-741aeb1a9817`。`npm run deploy` = 构建 → `wrangler deploy` → 等线上首页与 `dist/index.html` 相同。
 - **构建**：`dist/` 12 个文件（`index.html` + 11 资源），由 `scripts/build.mjs` 生成；已注入 canonical、OG/Twitter meta（分享封面 `public/og.png`）与页脚真实源码链接。
-- **旧项目归档**：GitHub `xiaoman-slide` 已 Archived 只读；Release <https://github.com/xudongdedong1988/xiaoman-slide/releases/tag/v1.0.0> 指向 `213857e`；旧线上站不变（200，字节与快照一致）。本地归档在 `~/Desktop/GitHub项目-归档/`（README 已补记归档后状态，`SHA256SUMS.txt` 仍 47 项全通过）。
+- **旧项目归档**：GitHub `xiaoman-slide` 已 Archived 只读；Release <https://github.com/cxd0211/xiaoman-slide/releases/tag/v1.0.0> 指向 `213857e`；旧线上站不变（200，字节与快照一致）。本地归档在 `~/Desktop/GitHub项目-归档/`（README 已补记归档后状态，`SHA256SUMS.txt` 仍 47 项全通过）。
 - **复现**：Node ≥ 22、本机 Chrome、已登录的 `wrangler` 与 `gh`。步骤见 README 的「本地运行、测试与上线」。无任何凭据被写入仓库或本记录。
 
 ## 5. 边界与还没做的事（v1.0 当时的状态）
@@ -239,7 +239,7 @@ v1.1 的截图：`desktop-crispy-home` / `crack1` / `crack3` / `broken` / `core`
 | 9 | 减少动态效果：脆皮仍可捏碎、计数正确，但无粒子 / 动画震动；有替代文本 | browser-run「prefers-reduced-motion · 脆皮」（糖壳仍能按到咔嚓、脆响 +1、无粒子、无震屏、壳片静态、0 脚本错误） | ✅ 通过 |
 | 10 | 既有软模式 21 组回归全过；无横向溢出（1280×960 / 768×1024 / 390×844 / 320×568）；0 个脚本错误 | browser-run.txt 全量 30 组含原 21 组；unit-tests.tap 47 条全过；check.txt 通过 | ✅ 通过 |
 | 11 | 线上：resize 后仍是同一个 Worker 地址，dist 文件哈希一致，匿名访客可切到脆皮捏碎一只并刷新保留 | **已上线**：`npm run deploy` 已把 v1.1 部署到 `https://nieniele.xudongdedong.workers.dev`（Worker 版本 `0dedcd1f`）；`npm run test:deployment` 逐文件校验 **14 个线上文件全部 HTTP 200 且 SHA-256 与本地 `dist` 一致**（含 `src/crispy.js`、`src/crispy-rules.js`），不存在路径 404；`npm run test:anonymous` 用全新 Chrome 用户目录访问线上站，**5 项检查通过、0 脚本错误**：软模式触摸 +1 / 深捏 +1 → 刷新保留；再切到脆皮模式连点敲碎一只 → **今日脆响 +1 且软模式的 2 下不受影响** → 刷新后仍在脆皮模式、两套计数都保留。证据见 [deployment.json](evidence/deployment.json) 与 [anonymous.json](evidence/anonymous.json) | ✅ 通过 |
-| 12 | 华容道仓库 `isArchived=false`、Issues / PR 可用；旧目录改名后本地 git / worktree / 旧线上站正常，两项目不同目录、都公开 | 本机只读核对：`gh repo view xudongdedong1988/xiaoman-slide` → `isArchived=false`、`visibility=PUBLIC`、`hasIssuesEnabled=true`；旧线上站 HTTP 200 / 10,147 字节（与 v1.0 记录一致）；旧仓库本地 HEAD `2c6d5ec`、tag `v1.0.0` 在位，工作目录已更名为 `~/Desktop/GitHub项目-华容道`，归档快照仍在 `~/Desktop/GitHub项目-归档/`；本仓库远端为 `https://github.com/xudongdedong1988/nieniele.git`，两个目录、仓库、线上地址、存储键互不混用 | ✅ 已核对 |
+| 12 | 华容道仓库 `isArchived=false`、Issues / PR 可用；旧目录改名后本地 git / worktree / 旧线上站正常，两项目不同目录、都公开 | 本机只读核对：`gh repo view cxd0211/xiaoman-slide` → `isArchived=false`、`visibility=PUBLIC`、`hasIssuesEnabled=true`；旧线上站 HTTP 200 / 10,147 字节（与 v1.0 记录一致）；旧仓库本地 HEAD `2c6d5ec`、tag `v1.0.0` 在位，工作目录已更名为 `~/Desktop/GitHub项目-华容道`，归档快照仍在 `~/Desktop/GitHub项目-归档/`；本仓库远端为 `https://github.com/cxd0211/nieniele.git`，两个目录、仓库、线上地址、存储键互不混用 | ✅ 已核对 |
 
 ## 10. 已知边界与明确不做的事（v1.1）
 

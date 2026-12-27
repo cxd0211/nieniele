@@ -1,6 +1,6 @@
 /** 匿名新访客：全新 Chrome 用户目录、真实的线上地址，触摸捏一次并刷新验证。运行：npm run test:anonymous */
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,6 +8,7 @@ import { spawn } from 'node:child_process';
 import { SITE } from './deployed.mjs';
 
 const root = resolve(fileURLToPath(new URL('../', import.meta.url)));
+const repository = (await readFile(resolve(root, '.release', 'repository.txt'), 'utf8')).trim();
 const chrome = process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const profile = await mkdtemp(join(tmpdir(), 'nienie-anonymous-'));
 const port = 9500 + Math.floor(Math.random() * 250);
@@ -98,7 +99,7 @@ try {
   assert.equal(s.sw, s.iw, '线上手机宽度不应横向溢出');
   assert.equal(s.squads, 5);
   assert.equal(s.character, 'peach');
-  assert.equal(s.source, 'https://github.com/xudongdedong1988/nieniele');
+  assert.equal(s.source, repository);
   assert.equal(s.canonical, SITE);
   await evaluate(`(() => { const c = document.querySelector('#squishy'); return !!c && !!c.querySelector('svg.squishy-art'); })()`);
   await writeFile(resolve(root, 'docs', 'screenshots', 'live-mobile-anonymous.png'), Buffer.from((await call('Page.captureScreenshot', { format: 'png' })).data, 'base64'));

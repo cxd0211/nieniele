@@ -12,7 +12,7 @@
 ## 直接捏
 
 - **在线玩：** [https://nieniele.xudongdedong.workers.dev](https://nieniele.xudongdedong.workers.dev)
-- **源码：** [xudongdedong1988/nieniele](https://github.com/xudongdedong1988/nieniele)
+- **源码：** [cxd0211/nieniele](https://github.com/cxd0211/nieniele)
 - **交付记录（做成了什么、怎么验的）：** [docs/DELIVERY.md](docs/DELIVERY.md)
 - **设计 Brief 与验收：** [PROJECT_BRIEF.md](PROJECT_BRIEF.md)
 - **脆皮捏捏的调研与取舍：** [docs/RESEARCH-crispy.md](docs/RESEARCH-crispy.md) · [v1.1 设计说明](docs/DESIGN-v1.1.md)
@@ -139,7 +139,7 @@ wrangler.jsonc          Cloudflare Workers 静态资源（nieniele）
 | | 小满 · 数字华容道 | 捏捏乐（本项目） |
 | --- | --- | --- |
 | 目录 | `~/Desktop/项目/源码项目/xiaoman-slide` | `~/Desktop/项目/源码项目/nieniele` |
-| GitHub | [xudongdedong1988/xiaoman-slide](https://github.com/xudongdedong1988/xiaoman-slide) · public · **正常运营**（可提 Issue / PR） | [xudongdedong1988/nieniele](https://github.com/xudongdedong1988/nieniele) · public · 正常运营 |
+| GitHub | [cxd0211/xiaoman-slide](https://github.com/cxd0211/xiaoman-slide) · public · **正常运营**（可提 Issue / PR） | [cxd0211/nieniele](https://github.com/cxd0211/nieniele) · public · 正常运营 |
 | 线上 | [xiaoman-slide.xudongdedong.workers.dev](https://xiaoman-slide.xudongdedong.workers.dev) | [nieniele.xudongdedong.workers.dev](https://nieniele.xudongdedong.workers.dev) |
 | 本地存储键 | `xiaoman-slide.v1` | `nieniele.profile.v1` |
 | 历史归档快照 | `~/Desktop/项目/归档/游戏项目/`（v1.0.0 源码快照 + zip + 校验清单） | — |

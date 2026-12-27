@@ -67,9 +67,8 @@ if (resolve(process.argv[1] ?? '') === fileURLToPath(import.meta.url)) {
   assert.ok(builtHtml.includes(`rel="canonical" href="${SITE}"`), '构建后的 canonical 应指向线上地址');
   assert.equal(builtHtml.includes('__SOURCE_REPOSITORY__'), false, '构建后不能残留仓库占位符');
   const sourceHref = builtHtml.match(/id="source-link" href="([^"]+)"/)?.[1] ?? '';
-  assert.match(sourceHref, /^https:\/\/github\.com\/xudongdedong1988\/nieniele$/, '页脚源码链接应指向 nieniele 仓库');
-
   const repository = (await readFile(resolve(root, '.release', 'repository.txt'), 'utf8').catch(() => '')).trim();
+  assert.equal(sourceHref, repository, '页脚源码链接应与 .release/repository.txt 一致');
   const evidence = {
     date: new Date().toISOString(),
     url: SITE,
